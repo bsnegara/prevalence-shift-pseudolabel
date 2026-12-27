@@ -1,5 +1,7 @@
 # Prevalence shift and pseudo-labeling for rare findings in multi-label chest X-ray
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677790.svg)](https://doi.org/10.5281/zenodo.25677790)
+
 Code and aggregated results for the paper
 
 > B. S. Negara, *How Prevalence Shift Breaks Pseudo-Labeling for Rare Findings in Multi-Label Chest X-Ray: A Comparative Analysis of Thresholding and Prior Strategies* (under review).
