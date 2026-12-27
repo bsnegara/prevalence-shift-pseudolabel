@@ -15,7 +15,7 @@ The study asks how fragile published pseudo-label selection rules are when the p
 
 ## Data
 
-CheXpert-v1.0-small must be obtained from the Stanford AIMI Center under its licence; no images or labels are redistributed here. The notebook expects the Kaggle copy of CheXpert-v1.0-small and a file `split_and_prior.npz` with the patient-level split indices (`idx_lab`, `idx_unl`, `idx_test`) into the frontal training images. The split file will be added to this repository.
+CheXpert-v1.0-small must be obtained from the Stanford AIMI Center under its licence; no images or labels are redistributed here. The notebook expects the Kaggle copy of CheXpert-v1.0-small and a file `split_and_prior.npz` with the patient-level split indices (`idx_lab`, `idx_unl`, `idx_test`) into the frontal training images. The split file is provided in `splits/split_and_prior.npz`; it contains only image indices (`idx_lab` 17,509, `idx_unl` 154,312, `idx_test` 19,206, by patient) into the frontal images of CheXpert-v1.0-small `train.csv` in file order, and the aggregate per-finding prevalence of each part. Upload this folder as a Kaggle dataset and add it as an input.
 
 ## Running
 
