@@ -31,5 +31,5 @@ proporsi
 Model teranalisis: 6/6
 D1: TIDAK DIDUKUNG
 D2: TIDAK DIDUKUNG
-D3-EM: TINJAU H2 (median gap closed 1.22 ≥ 0,8)
-D3-BBSE: TINJAU H2 (median gap closed 1.29 ≥ 0,8)
+D3-EM: TINJAU (median gap closed 1.22 ≥ 0,8)
+D3-BBSE: TINJAU (median gap closed 1.29 ≥ 0,8)
