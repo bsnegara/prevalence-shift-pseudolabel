@@ -1,0 +1,62 @@
+{
+ "IMG": 224,
+ "SEED": 42,
+ "TEST_FRAC": 0.1,
+ "LABEL_FRACS": [
+  0.05,
+  0.2
+ ],
+ "CLASSES": [
+  "Enlarged Cardiomediastinum",
+  "Cardiomegaly",
+  "Lung Opacity",
+  "Lung Lesion",
+  "Edema",
+  "Consolidation",
+  "Pneumonia",
+  "Atelectasis",
+  "Pneumothorax",
+  "Pleural Effusion",
+  "Pleural Other",
+  "Fracture",
+  "Support Devices"
+ ],
+ "COMPETITION": [
+  "Atelectasis",
+  "Cardiomegaly",
+  "Consolidation",
+  "Edema",
+  "Pleural Effusion"
+ ],
+ "B": 32,
+ "MU": 3,
+ "LR": 0.0001,
+ "WD": 1e-05,
+ "EMA": 0.999,
+ "ITERS": 6000,
+ "WARMUP": 500,
+ "EVAL_EVERY": 500,
+ "EVAL_SUBSET": 5000,
+ "TAU": 0.95,
+ "CAP_KEEP": 0.8,
+ "RARE_THR": 0.1,
+ "SCEN": {
+  "rare_up": [
+   1.0,
+   0.35
+  ],
+  "rare_down": [
+   0.2,
+   1.0
+  ]
+ },
+ "SEEDS": [
+  0,
+  1,
+  2
+ ],
+ "FLEX_MIN": 0.5,
+ "BOOT": 200,
+ "EM_ITERS": 500,
+ "TIME_BUDGET_H": 11.3
+}
